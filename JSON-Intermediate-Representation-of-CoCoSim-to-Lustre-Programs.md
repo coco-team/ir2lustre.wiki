@@ -337,3 +337,47 @@ stable, or increase state depending on the condition, whether <span
 class="sans-serif">population</span> is greater than, equal to or less
 than 32.0. Stateflow is translated into Lustre automaton based on its
 semantics.
+
+### 2.4.1 Translation of States
+
+Staeflow has two types of states: exclusive and parallel. State can be
+nested in another state. Each state has nine different actions i.e.,
+Entry, During, Exit, Bind, On, OnAfter, OnBefore, OnAt, and OnEvery.
+Among those, the translation currently only supports Entry, During and
+Exit actions. Stateflow State is translated into an automaton state in
+Lustre with its during actions as its body equations. An initialization
+state is created with the Entry actions of the first state of the system
+as its body equations. A center point state is created as the initial
+state to control the transitions. A transition in Stateflow charts is
+encoded as a strong transition in Lustre “<span
+class="sans-serif">unless</span> condExpr <span
+class="sans-serif">restart</span> stateName".
+
+We create a state id for each original state of the system with 0 being
+the id for the initialization state. We currently support exclusive
+states with no nested states. For each simple transition from a state
+<span class="sans-serif">src</span> to another state <span
+class="sans-serif">dest</span> with a condition <span
+class="sans-serif">condExpr</span>, condition actions <span
+class="sans-serif">condActions</span> and transition actions <span
+class="sans-serif">transitActions</span>, we create a Lustre automaton
+state <span class="sans-serif">src\_to\_dest</span> with condition
+actions <span class="sans-serif">condActions</span>, transition actions
+<span class="sans-serif">transitActions</span>, the Exit actions of
+<span class="sans-serif">src</span> and the Entry actions of <span
+class="sans-serif">dest</span> being its body equations. At each Lustre
+automaton state, we set the next active state id to the id of the
+destination state. For example, at the state <span
+class="sans-serif">src\_to\_dest</span>, we would set the next active
+state id to the id of the <span class="sans-serif">dest</span> state.
+After executing all the actions, each state will go back to the center
+point state via weak transition “<span class="sans-serif">unless</span>
+true <span class="sans-serif">restart</span> center\_point\_state".
+
+The execution order of transitions in the Stateflow is maintained in the
+strong transitions of the initial Lustre automaton state by following
+the 12 o’clock rule in Stateflow chart. The transition at 12 o’clock is
+evaluated first and the rest is evaluated from top to bottom and from
+left to right. Therefore, we put the transition condition of the
+transition at 12 o’clock at the top and the rest is listed following
+from top to bottom and from left to right.

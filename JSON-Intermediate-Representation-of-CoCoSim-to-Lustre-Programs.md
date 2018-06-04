@@ -73,7 +73,6 @@ class="sans-serif">“DstBlock"</span> with handle <span
 class="sans-serif">“91.000732421875"</span>, which is the handle of the
 terminator block <span class="sans-serif">“Safety\_term"</span>.
 
-to    
 Figure <a href="#cocosimsafety" data-reference-type="ref" data-reference="cocosimsafety">[cocosimsafety]</a>
 shows the CoCoSim model of the observer block <span
 class="sans-serif">“Safety"</span> and

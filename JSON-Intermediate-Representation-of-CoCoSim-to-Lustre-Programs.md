@@ -246,3 +246,17 @@ class="sans-serif">real\_to\_bool</span> are defined as
 *o**u**t**p**u**t*= <span class="sans-serif">if</span>
 *i**n**p**u**t* = 0(0.0) <span class="sans-serif">then</span>
 *t**r**u**e* <span class="sans-serif">else</span> *f**a**l**s**e*.
+
+#### Conditional Operators
+
+Operator SwitchCase is translated into <span class="sans-serif">if ⋯
+then ⋯ else if ⋯ then ⋯</span> . For the IF operator, the conditional
+expressions are translated separately using the expression parser
+*ParBoiled* as the conditional expressions are in the string format. The
+expressions are defined by the syntax in
+Figure <a href="#fig:grammar" data-reference-type="ref" data-reference="fig:grammar">[fig:grammar]</a>.
+
+When parsing the expressions, the expression will be constructed as an
+abstract syntax tree. As we traverse the abstract syntax tree, the
+variables will be substituted by the concrete expressions corresponding
+to them.

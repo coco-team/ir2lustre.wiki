@@ -94,3 +94,20 @@ source block inports <span class="sans-serif">“In1"</span> and <span
 class="sans-serif">“In2"</span>. They all together comprise the
 expression: <span class="sans-serif">Safety = Out1 AND (In1  &gt; =
 In2)</span>.
+
+## 1.2 CoCoSim Stateflow in JSON
+
+A Stateflow is defined as the value of <span
+class="sans-serif">StateflowContent</span> in JSON. The translation
+supports <span class="sans-serif">Data</span>, <span
+class="sans-serif">States</span>, <span
+class="sans-serif">Junctions</span>, and <span
+class="sans-serif">Truthtables</span>, where each of them is an array of
+items as shown in the example in
+Figure <a href="#stateflow_json" data-reference-type="ref" data-reference="stateflow_json">[stateflow_json]</a>.
+<span class="sans-serif">Data</span> defines input, output, and local
+variables used in the Stateflow. <span class="sans-serif">States</span>
+defines state information and its composition such as state path,
+substates inside and transitions out of it, whereas <span
+class="sans-serif">Junctions</span> defines transitions associated with
+condition, condition actions and transition actions.

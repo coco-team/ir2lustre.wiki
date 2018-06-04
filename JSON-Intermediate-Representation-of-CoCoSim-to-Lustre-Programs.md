@@ -320,3 +320,20 @@ class="sans-serif">“bacterialPopulation"</span> and its contract
 definition in JSON respectively. The Lustre programs translated from the
 JSON model of the bacterialPopulation are shown
 Figure <a href="#lusnodecon" data-reference-type="ref" data-reference="lusnodecon">[lusnodecon]</a> <a href="#luscon" data-reference-type="ref" data-reference="luscon">[luscon]</a>.
+
+## 2.4 Translation of Stateflow Charts
+
+Stateflow is an extension of Simulink for modeling and simulating
+decision logic based on state machines and flow charts. Stateflow
+including state transition diagrams, flow charts, state transition
+tables, and truth tables, allows to model how your system reacts to
+events, conditions, and external inputs. Stateflow can also be used to
+model state machines and its behaviors.
+Figure <a href="#sf" data-reference-type="ref" data-reference="sf">[sf]</a>
+shows a stateflow example, which has 4 states start, decreasing,
+increasing, and stable and a junction. Each state transits to the same
+junction without any condition. The junction transits to decrease,
+stable, or increase state depending on the condition, whether <span
+class="sans-serif">population</span> is greater than, equal to or less
+than 32.0. Stateflow is translated into Lustre automaton based on its
+semantics.

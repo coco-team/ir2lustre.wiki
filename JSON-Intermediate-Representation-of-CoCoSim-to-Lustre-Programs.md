@@ -14,7 +14,7 @@ We define a [JSON schema](https://github.com/coco-team/ir2lustre/blob/master/doc
 
 We will discuss block content and Stateflow content definitions in the following two sections.
 
-# 1.1 CoCoSim Blocks in JSON
+## 1.1 CoCoSim Blocks in JSON
 
 Each block is uniquely identified by its block handle.
 The ``BlockType`` field specifies the type of a block. 
@@ -22,8 +22,8 @@ The blocks connectivity information is stored in the ``PortConnectivity`` field,
 The ``Origin_path`` is the full path to the block in the CoCoSim model.
 The value of ``Port`` of inports or outports is the position index in the inputs or outputs. 
 
-Figure~\ref{cocosimmodel} shows an overview of a CoCoSim model ``unsafe\_1\_PP" and Figure~\ref{jsoninport} shows a snippet of its JSON representation. 
-\textsf{``In1"} and \textsf{``In2"} are the names of the inport blocks; \textsf{``Inport"} is the type of block \textsf{``In1"}; and the handle is \textsf{``77.0003662109375"}, which is the unique identifier for \textsf{``In1"}. 
+Figure~\ref{cocosimmodel} shows an overview of a CoCoSim model ``unsafe\_1\_PP`` and Figure~\ref{jsoninport} shows a snippet of its JSON representation. 
+``In1`` and ``In2`` are the names of the inport blocks; ``Inport`` is the type of block ``In1``; and the handle is ``77.0003662109375``, which is the unique identifier for ``In1``. 
 \textsf{``Out1"} is the outport of the block.
 The data type of \textsf{``In1"} is stored in the attribute \textsf{``Outport"} of \textsf{``CompiledPortDataTypes"}, which is Boolean. 
 Since \textsf{``In1"} is an inport of top most node, it only has destination blocks. 

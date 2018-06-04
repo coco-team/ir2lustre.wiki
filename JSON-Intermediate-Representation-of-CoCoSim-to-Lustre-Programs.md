@@ -73,6 +73,7 @@ class="sans-serif">“DstBlock"</span> with handle <span
 class="sans-serif">“91.000732421875"</span>, which is the handle of the
 terminator block <span class="sans-serif">“Safety\_term"</span>.
 
+to    
 Figure <a href="#cocosimsafety" data-reference-type="ref" data-reference="cocosimsafety">[cocosimsafety]</a>
 shows the CoCoSim model of the observer block <span
 class="sans-serif">“Safety"</span> and
@@ -86,4 +87,11 @@ class="sans-serif">“ &gt; ="</span>. Based on the connectivities defined
 in the port connectivity, <span class="sans-serif">“Safety"</span>
 connects with the source block logical operator <span
 class="sans-serif">“AND"</span>, the logical operator <span
-class="sans-serif">“AND"</span> connects
+class="sans-serif">“AND"</span> connects with the source blocks
+relational operator <span class="sans-serif">“ &gt; ="</span> and the
+inport block <span class="sans-serif">“Out1"</span>, and the relational
+operator <span class="sans-serif">“ &gt; ="</span> connects with the
+source block inports <span class="sans-serif">“In1"</span> and <span
+class="sans-serif">“In2"</span>. They all together comprise the
+expression: <span class="sans-serif">Safety = Out1 AND (In1  &gt; =
+In2)</span>.

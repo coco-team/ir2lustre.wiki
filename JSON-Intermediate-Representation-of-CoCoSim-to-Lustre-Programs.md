@@ -260,3 +260,26 @@ When parsing the expressions, the expression will be constructed as an
 abstract syntax tree. As we traverse the abstract syntax tree, the
 variables will be substituted by the concrete expressions corresponding
 to them.
+
+Types
+-----
+
+Types in CoCoSim models are not strictly defined. They can be mixed
+compared, i.e., an integer can compare to a Boolean. However, Lustre
+language is a strictly typed language. To be better handle types in
+CoCoSim models, we define six auxiliary functions for converting typed
+expressions. They are <span class="sans-serif">bool\_to\_int,
+bool\_to\_real, int\_to\_bool, real\_to\_bool, real\_to\_int</span> and
+<span class="sans-serif">int\_to\_real</span>.
+
+While translating expressions comparisons, if two different typed
+expressions, their types will be lifted to the highest type. If Boolean
+typed expressions are compared, they will be converted to integer and
+compare. For example, in the “unsafe\_1\_PP" model, since the inputs In1
+and In2 are Boolean types but we are comparing them, we need to lift
+their types to integer by wrapping them with <span
+class="sans-serif">bool\_to\_int</span> and do the comparison
+afterwards. If an expression is typed with Integer or Real and it is
+used as Boolean in the model, it will be lowered to a Boolean by calling
+the function <span class="sans-serif">int\_to\_bool</span> or <span
+class="sans-serif">real\_to\_bool</span>.

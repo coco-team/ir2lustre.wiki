@@ -18,10 +18,9 @@ We will discuss block content and Stateflow content definitions in the following
 
 Each block is uniquely identified by its block handle.
 The ``BlockType`` field specifies the type of a block. 
-%For example, an inport block of a CoCoSim model has a ``BlockType" ``Inport".
-The blocks connectivity information is stored in the \textsf{``PortConnectivity"} field, where \textsf{``SrcBlock"} stores the handles of incoming blocks, whereas \textsf{``DstBlock"} stores the handles of destination blocks. 
-The \textsf{``Origin\_path"} is the full path to the block in the CoCoSim model.
-The value of \textsf{``Port"} of inports or outports is the position index in the inputs or outputs. 
+The blocks connectivity information is stored in the ``PortConnectivity`` field, where ``SrcBlock`` stores the handles of incoming blocks, whereas ``DstBlock`` stores the handles of destination blocks. 
+The ``Origin_path`` is the full path to the block in the CoCoSim model.
+The value of ``Port`` of inports or outports is the position index in the inputs or outputs. 
 
 Figure~\ref{cocosimmodel} shows an overview of a CoCoSim model ``unsafe\_1\_PP" and Figure~\ref{jsoninport} shows a snippet of its JSON representation. 
 \textsf{``In1"} and \textsf{``In2"} are the names of the inport blocks; \textsf{``Inport"} is the type of block \textsf{``In1"}; and the handle is \textsf{``77.0003662109375"}, which is the unique identifier for \textsf{``In1"}. 

@@ -1,4 +1,4 @@
-1. # JSON Representation of CoCoSim Models
+# 1. JSON Representation of CoCoSim Models
 CoCoSim supports a subset of the blocks provided by the Simulink toolset. 
 A CoCoSim model is a visualization of a set of Simulink blocks declarations, their connectivities and Stateflows.
 The translation supports a subset of CoCoSim functional blocks including Vector Concatenate, Selector, Constant, Data Type Conversion, Demux, Logic, Math, MinMax, Mux, Product, Relational Operator, Rounding, Sum, Switch and UnitDelay. 

@@ -22,17 +22,17 @@ The blocks connectivity information is stored in the ``PortConnectivity`` field,
 The ``Origin_path`` is the full path to the block in the CoCoSim model.
 The value of ``Port`` of inports or outports is the position index in the inputs or outputs. 
 
-Figure~\ref{cocosimmodel} shows an overview of a CoCoSim model ``unsafe\_1\_PP`` and Figure~\ref{jsoninport} shows a snippet of its JSON representation. 
+Figure~\ref{cocosimmodel} shows an overview of a CoCoSim model ``unsafe_1_PP`` and Figure~\ref{jsoninport} shows a snippet of its JSON representation. 
 ``In1`` and ``In2`` are the names of the inport blocks; ``Inport`` is the type of block ``In1``; and the handle is ``77.0003662109375``, which is the unique identifier for ``In1``. 
-\textsf{``Out1"} is the outport of the block.
-The data type of \textsf{``In1"} is stored in the attribute \textsf{``Outport"} of \textsf{``CompiledPortDataTypes"}, which is Boolean. 
-Since \textsf{``In1"} is an inport of top most node, it only has destination blocks. 
-The handles of its destination blocks are store as values \textsf{\{79.0003662109375, 92.0008544921875\}} in \textsf{``DstBlock"} of \textsf{``PortConnectivity"}. 
-The \textsf{``Origin\_path"} of \textsf{``In1"} is \textsf{``unsafe\_1\_PP/In1"}.
-\textsf{``In1"} has a ports value of 1, meaning it is the first input. 
-Subsystem is a type of \textsf{subsystem}, which defines the relations among \textsf{``In1", ``In2"}, and \textsf{``Out1"}. 
-Safety is an observer block that defines a property in terms of inputs and outputs of the subsystem block ``unsafe\_1\_PP". 
-Safety\_term is a terminator block.
+``Out1`` is the outport of the block.
+The data type of ``In1`` is stored in the attribute ``Outport`` of ``CompiledPortDataTypes``, which is Boolean. 
+Since ``In1`` is an inport of top most node, it only has destination blocks. 
+The handles of its destination blocks are store as values {79.0003662109375, 92.0008544921875} in ``DstBlock`` of ``PortConnectivity``. 
+The ``Origin_path`` of ``In1`` is ``unsafe_1_PP/In1``.
+``In1`` has a ports value of 1, meaning it is the first input. 
+_Subsystem_ is a type of ``subsystem``, which defines the relations among ``In1``, ``In2``, and ``Out1``. 
+Safety is an observer block that defines a property in terms of inputs and outputs of the subsystem block ``unsafe_1_PP``. 
+Safety_term is a terminator block.
 
 Figure~\ref{jsonsafety} shows a snippet of the observer block ``safety" in JSON, which is a type of subsystem block with the annotation type \textsf{``ensures"}.
 It connects with \textsf{``SrcBlock"} with handles\textsf{ \{77.0003662109375, 78.0003662109375, 920008544921875\}}, which are the handles of inports \textsf{``In1"} and \textsf{``In2"} and outport \textsf{``Out1"} of the calling node \textsf{``unsafe\_1\_PP"},  and connects with \textsf{``DstBlock"} with handle \textsf{``91.000732421875"}, which is the handle of the terminator block \textsf{``Safety\_term"}. 

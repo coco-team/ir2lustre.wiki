@@ -204,3 +204,45 @@ operations in Lustre based on their semantics. The translation currently
 supports vector/matrix concatenation horizontally and vertically. Vector
 selector is represented by using access notations for array elements in
 Lustre, similarly for Demux and Mux.
+
+#### Rounding and Data Type Conversion
+
+Rounding blocks including <span class="sans-serif">Floor, Ceil,
+Round</span>, and <span class="sans-serif">Fix</span> are translated as
+Lustre Nodes. Since Kind 2 supports conversion between Real and Integer
+by using two keywords <span class="sans-serif">"real"</span> and <span
+class="sans-serif">"int"</span>, we use them to create a node to encode
+the operator <span class="sans-serif">floor</span> as
+*f**l**o**o**r* = real(int *x*), where *x* and *f**l**o**o**r* are both
+real numbers and *f**l**o**o**r* is the result of applying operator
+<span class="sans-serif">floor</span> on *x*. And the <span
+class="sans-serif">ceil</span> block is encoded in terms of <span
+class="sans-serif">floor</span> as *c**e**i**l* =  − floor( − *x*).
+Round block is translated to a node <span
+class="sans-serif">round</span> with its body equation defined as
+*r**o**u**n**d* = if *x* &gt;  = 0.0 then ceil(abs(*x*)) <span
+class="sans-serif">else</span>  − ceil(abs(*x*)), where <span
+class="sans-serif">abs</span> is a Lustre node to compute the absolute
+value of the input. Fix block is translated to a node <span
+class="sans-serif">fix</span> with its body equation defined as
+*f**i**x* = if *x* &gt;  = 0.0 then floor(abs(*x*)) <span
+class="sans-serif">else</span>  − floor(abs(*x*)). Data Type Conversion
+block is translated either using keywords <span
+class="sans-serif">real</span> and <span class="sans-serif">int</span>
+or Lustre library nodes. For data types conversions between integer and
+real numbers, we use keywords <span class="sans-serif">real</span> and
+<span class="sans-serif">int</span> respectively. For data types
+conversions between <span class="sans-serif">bool</span> and <span
+class="sans-serif">integer(real)</span>, we use library nodes <span
+class="sans-serif">bool\_to\_int, bool\_to\_real, int\_to\_bool</span>
+and <span class="sans-serif">real\_to\_bool</span> respectively, where
+<span class="sans-serif">bool\_to\_int</span> and <span
+class="sans-serif">bool\_to\_real</span> are defined as
+*o**u**t**p**u**t*= <span class="sans-serif">if</span> *i**n**p**u**t*
+<span class="sans-serif">then</span> 1(1.0) <span
+class="sans-serif">else</span> 0(0.0) , and <span
+class="sans-serif">int\_to\_bool</span> and <span
+class="sans-serif">real\_to\_bool</span> are defined as
+*o**u**t**p**u**t*= <span class="sans-serif">if</span>
+*i**n**p**u**t* = 0(0.0) <span class="sans-serif">then</span>
+*t**r**u**e* <span class="sans-serif">else</span> *f**a**l**s**e*.

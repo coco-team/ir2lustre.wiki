@@ -10,6 +10,6 @@ The front end of CoCoSim translates a CoCoSim model to an intermediate represent
 The root of the JSON file consists of meta information about the model including the file path, the sample time of the CoCoSim model and the date of the model generated, and the definition of top-level block.
 The top-level block definition is defined as a pair of block identifier and a value, where value stores its content information.
 
-We define the JSON schema for the intermediate representation of a CoCoSim model consisting of meta information, block content definition, and Stateflow content definition.
+We define a [JSON schema](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/cocosim_schema.json) for the intermediate representation of a CoCoSim model consisting of meta information, block content definition, and Stateflow content definition.
 
 We will discuss block content and Stateflow content definitions in the following two sections.

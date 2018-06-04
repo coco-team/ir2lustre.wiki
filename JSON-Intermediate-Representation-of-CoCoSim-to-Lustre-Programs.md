@@ -381,3 +381,34 @@ evaluated first and the rest is evaluated from top to bottom and from
 left to right. Therefore, we put the transition condition of the
 transition at 12 o’clock at the top and the rest is listed following
 from top to bottom and from left to right.
+
+### 2.4.2 Translation of Junctions
+
+A junction is a decision point for transitions. Junctions are compressed
+to simple transitions to states based on its semantics. A simple
+transition is defined as a transition from a state to another state
+based on some condition.
+Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>
+shows a conversion from a stateflow chart with junctions to an
+equivalent one without junctions. Compression of junctions follows the
+evaluation rule of junctions in stateflow charts. Consider the example
+in
+Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>,
+there are 4 states and 1 junction in the original stateflow chart on the
+left, where S1 is the start state. At the beginning of the system clock
+tick, the system starts evaluating C1 and C2, if C1 and C2 are both
+valid, it execute S1’s exit actions, Ac1, Ac2, At1, At2 and entB() and
+set the next active state id to the id of S2. In this case, we compress
+together conditions C1 and C2 on the junction, and create a new state
+<span class="sans-serif">S1\_exit\_to\_S2\_entry</span> with S1’s exit
+actions, Ac1, Ac2, At1, At2 and entB() being its body equations.
+Similarly, if C2 is valid and C3 is valid, the system execute S1’s exit
+actions, Ac1, Ac3, At1, At3 and entC() and set the next active state id
+to the id of S3, and we create a new state for the transition from S1 to
+S3. If C2 and C3 are both invalid and C1 is valid, the system execute
+Ac1 and set the next active state id to the id of S1. If C1 is invalid
+and C4 is valid, the system execute S1’s exit actions, Ac4, At4, and
+entD(). Otherwise, it will stay in S1 and execute S1’s During actions.
+Figure <a href="#automaton" data-reference-type="ref" data-reference="automaton">[automaton]</a>
+shows the Lustre automaton for the stateflow in
+Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>.

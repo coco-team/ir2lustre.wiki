@@ -137,3 +137,19 @@ separate nodes.
 
 <span class="sans-serif">- -%PROPERTY “property name"
 property\_expression</span>
+
+The <span class="sans-serif">property name</span> is the output variable
+name corresponding to the property, and the property expression is
+translated by substituting the input and output variables by concrete
+ones.
+
+The translation is initiated by translating the outports backwardly.
+Each outport and its connected expressions are translated into an
+equation, where the outport is the output of the equation and the right
+hand side of the equation is the definition of the output. The right
+hand side expression is translated recursively.
+Figure <a href="#lus" data-reference-type="ref" data-reference="lus">[lus]</a>
+shows the Lustre programs translated from the CoCoSim model
+“unsafe\_1\_PP". Each expression is defined in terms of the following
+operators. We will describe the mappings of those operators in Lustre in
+the following paragraphs.

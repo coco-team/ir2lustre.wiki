@@ -14,10 +14,10 @@ We define a [JSON schema](https://github.com/coco-team/ir2lustre/blob/master/doc
 
 We will discuss block content and Stateflow content definitions in the following two sections.
 
-# 2. CoCoSim Blocks in JSON
+# 1.1 CoCoSim Blocks in JSON
 
 Each block is uniquely identified by its block handle.
-The \textsf{``BlockType"} field specifies the type of a block. 
+The ``BlockType`` field specifies the type of a block. 
 %For example, an inport block of a CoCoSim model has a ``BlockType" ``Inport".
 The blocks connectivity information is stored in the \textsf{``PortConnectivity"} field, where \textsf{``SrcBlock"} stores the handles of incoming blocks, whereas \textsf{``DstBlock"} stores the handles of destination blocks. 
 The \textsf{``Origin\_path"} is the full path to the block in the CoCoSim model.

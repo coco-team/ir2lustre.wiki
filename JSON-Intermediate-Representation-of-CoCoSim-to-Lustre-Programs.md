@@ -116,3 +116,24 @@ condition, condition actions and transition actions.
 
 Figure~\ref{basicmapping} shows a mapping from basic CoCoSim blocks to their equivalent representations in Lustre, which is currently supported by the translator. 
 
+## 2.1 CoCoSim constructs to Lustre constructs
+
+#### Subsystem, Inport, and Outport
+
+Subsystems create a hierarchical model comprising many layers. A
+subsystem is a set of blocks that you replace with a single <span
+class="sans-serif">Subsystem</span> block. Subsystem normally consists
+of a set of inports and a set of outports, where outports are defined by
+using inports and other blocks. In principle, almost all subsystems are
+translated into nodes in Lustre with inports being the inputs and
+outports being the outputs except for the observer subsystems and other
+minor blocks. The order of inputs and outputs are maintained during the
+translation. The hierarchical information about the model is translated
+into node calls.
+
+An exception would be the observer node. It will be inlined in the
+calling node as property statements instead of translating them as
+separate nodes.
+
+<span class="sans-serif">- -%PROPERTY “property name"
+property\_expression</span>

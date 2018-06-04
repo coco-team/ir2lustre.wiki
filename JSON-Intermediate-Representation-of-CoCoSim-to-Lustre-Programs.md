@@ -187,3 +187,20 @@ class="sans-serif">\*</span>. Operator Abs is translated into a node
 Abs. Operator Minmax is translated into a node Min or Max depending on
 the semantics of the subsystem. Operator CompareToZero/Constant is
 translated into a Lustre expression to compare to zero or a constant.
+
+#### Time Operators
+
+Operators Memory and UnitDelay are translated into the same time
+operator <span class="sans-serif">pre</span> with the values of First
+and X0 as their initial conditions respectively. Since Memory and
+UnitDelay may introduce the circular dependency issue, we create local
+variables for the portion of expression under <span
+class="sans-serif">pre</span> to break the circular dependency if any.
+
+#### Vector/Matrix Related Operators
+
+Vector Concatenation, Selector, Demux and Mux are translated into array
+operations in Lustre based on their semantics. The translation currently
+supports vector/matrix concatenation horizontally and vertically. Vector
+selector is represented by using access notations for array elements in
+Lustre, similarly for Demux and Mux.

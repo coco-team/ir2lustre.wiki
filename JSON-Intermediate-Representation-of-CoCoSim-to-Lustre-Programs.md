@@ -301,3 +301,22 @@ class="sans-serif">valid</span> and construct the signature of the
 contract by identifying with the signature of the calling node. The
 translation of expressions of contracts is the same as translating
 expressions in the subsystem blocks.
+
+Figure <a href="#contractmodel" data-reference-type="ref" data-reference="contractmodel">[contractmodel]</a>
+shows a CoCoSim model “bacterialPopulation" using contracts. And the
+contract body definition is shown in
+Figure <a href="#contractdef" data-reference-type="ref" data-reference="contractdef">[contractdef]</a>,
+where it has one <span class="sans-serif">assume</span>, two <span
+class="sans-serif">guarantees</span>, and three <span
+class="sans-serif">mode</span> connecting to the <span
+class="sans-serif">validator</span> block. The <span
+class="sans-serif">validator</span> block always has an outport <span
+class="sans-serif">valid</span>.
+Figure <a href="#jsoncontract" data-reference-type="ref" data-reference="jsoncontract">[jsoncontract]</a>
+and
+Figure <a href="#jsoncontractdef" data-reference-type="ref" data-reference="jsoncontractdef">[jsoncontractdef]</a>
+are the overview of CoCoSim model <span
+class="sans-serif">“bacterialPopulation"</span> and its contract
+definition in JSON respectively. The Lustre programs translated from the
+JSON model of the bacterialPopulation are shown
+Figure <a href="#lusnodecon" data-reference-type="ref" data-reference="lusnodecon">[lusnodecon]</a> <a href="#luscon" data-reference-type="ref" data-reference="luscon">[luscon]</a>.

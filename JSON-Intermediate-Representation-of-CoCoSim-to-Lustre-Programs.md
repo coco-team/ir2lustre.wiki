@@ -282,3 +282,22 @@ afterwards. If an expression is typed with Integer or Real and it is
 used as Boolean in the model, it will be lowered to a Boolean by calling
 the function <span class="sans-serif">int\_to\_bool</span> or <span
 class="sans-serif">real\_to\_bool</span>.
+
+## 2.3 Translation of CoCoSim contracts
+
+The Kind 2 contracts are introduced as additional features for modeling
+CoCoSim models. They are encapsulated in <span
+class="sans-serif">Subsystem</span> blocks and are accessible by using
+customized blocks. To distinguish different contract blocks, we use the
+<span class="sans-serif">“ContractBlockType"</span> in JSON to indicate
+whether a block is an <span class="sans-serif">assume</span>, <span
+class="sans-serif">guarantee</span>, <span
+class="sans-serif">mode</span>, <span
+class="sans-serif">requires</span>, or <span
+class="sans-serif">ensures</span> block. The contract block always
+returns a Boolean variable <span class="sans-serif">valid</span>. The
+translation ignores the output variable <span
+class="sans-serif">valid</span> and construct the signature of the
+contract by identifying with the signature of the calling node. The
+translation of expressions of contracts is the same as translating
+expressions in the subsystem blocks.

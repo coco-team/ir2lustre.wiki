@@ -153,3 +153,37 @@ shows the Lustre programs translated from the CoCoSim model
 “unsafe\_1\_PP". Each expression is defined in terms of the following
 operators. We will describe the mappings of those operators in Lustre in
 the following paragraphs.
+
+#### Subsystem
+
+Typically, if a subsystem is within another subsystem, it will be
+translated as a node call.
+
+#### Relational Operators
+
+Relational operators greater than, less than, equal to, not equal to,
+greater than or equal to, and less than or equal to are translated into
+their counterparts (&gt;,&lt;,=, &lt; &gt;, &gt; =, &lt; =) in Lustre.
+
+#### Logical Operators
+
+Logical operators <span class="sans-serif">AND, OR, NOT</span> and <span
+class="sans-serif">XOR</span> are translated into Lustre operators <span
+class="sans-serif">and, or, not</span> and <span
+class="sans-serif">xor</span>. Logical operators <span
+class="sans-serif">NAND, NOR</span>, and <span
+class="sans-serif">NXOR</span> are represented by using Lustre operators
+<span class="sans-serif">NOT</span> and <span class="sans-serif">AND,
+OR, XOR</span>.
+
+#### Mathematical Operators
+
+Mathematical operators sum, subtract, multiply, divide and mod are
+translated into <span class="sans-serif">+</span>, <span
+class="sans-serif">-</span>, <span class="sans-serif">\*</span>, <span
+class="sans-serif">div</span> and <span class="sans-serif">mod</span>
+respectively. Operator Gain is translated into <span
+class="sans-serif">\*</span>. Operator Abs is translated into a node
+Abs. Operator Minmax is translated into a node Min or Max depending on
+the semantics of the subsystem. Operator CompareToZero/Constant is
+translated into a Lustre expression to compare to zero or a constant.

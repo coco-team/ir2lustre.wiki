@@ -412,3 +412,32 @@ entD(). Otherwise, it will stay in S1 and execute S1’s During actions.
 Figure <a href="#automaton" data-reference-type="ref" data-reference="automaton">[automaton]</a>
 shows the Lustre automaton for the stateflow in
 Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>.
+
+## 2.5 Mapping Information
+
+The translation yields a JSON file for mapping purpose between the input
+Simulink model and the output Lustre program. For each subsystem block
+except for the observer block in Simulink, the translation generates its
+origin path in the Simulink model and its node name in Lustre as the
+values for <span class="sans-serif">OriginPath</span> and <span
+class="sans-serif">NodeName</span> in JSON respectively. And for each
+inport and outport of a subsystem block, it also generates its variable
+name in the Lustre program as the value for <span
+class="sans-serif">VariableName</span> additionally. For each contract
+block, the translation produces its <span
+class="sans-serif">OriginPath</span> in the Simulink model and its
+contract name <span class="sans-serif">ContractName</span> in Lustre
+with inports and outports names as <span
+class="sans-serif">VariableName</span> in JSON. The translation
+generates a property name and index for each assumption and guarantee as
+the values of <span class="sans-serif">PropertyName</span> and <span
+class="sans-serif">Index</span> in addition to its <span
+class="sans-serif">OriginPath</span> and <span
+class="sans-serif">ContractName</span>. For each require and ensure in a
+mode of a contract, it produces its origin path, contract name,
+require/ensure name, mode name and index as the values of <span
+class="sans-serif">OriginPath</span>, <span
+class="sans-serif">ContractName</span>, <span
+class="sans-serif">PropertyName</span>, <span
+class="sans-serif">Index</span> and <span
+class="sans-serif">ModeName</span>.

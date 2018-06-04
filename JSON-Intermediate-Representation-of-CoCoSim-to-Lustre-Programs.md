@@ -261,8 +261,7 @@ abstract syntax tree. As we traverse the abstract syntax tree, the
 variables will be substituted by the concrete expressions corresponding
 to them.
 
-Types
------
+## 2.2 Types
 
 Types in CoCoSim models are not strictly defined. They can be mixed
 compared, i.e., an integer can compare to a Boolean. However, Lustre

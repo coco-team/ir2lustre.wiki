@@ -111,3 +111,8 @@ defines state information and its composition such as state path,
 substates inside and transitions out of it, whereas <span
 class="sans-serif">Junctions</span> defines transitions associated with
 condition, condition actions and transition actions.
+
+# 2. Mapping from Basic CoCoSim Blocks to Lustre Constructs
+
+Figure~\ref{basicmapping} shows a mapping from basic CoCoSim blocks to their equivalent representations in Lustre, which is currently supported by the translator. 
+

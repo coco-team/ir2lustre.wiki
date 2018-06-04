@@ -114,7 +114,10 @@ condition, condition actions and transition actions.
 
 # 2. Mapping from Basic CoCoSim Blocks to Lustre Constructs
 
-Figure~\ref{basicmapping} shows a mapping from basic CoCoSim blocks to their equivalent representations in Lustre, which is currently supported by the translator. 
+Figure <a href="#basicmapping" data-reference-type="ref" data-reference="basicmapping">[basicmapping]</a>
+shows a mapping from basic CoCoSim blocks to their equivalent
+representations in Lustre, which is currently supported by the
+translator.
 
 ## 2.1 CoCoSim constructs to Lustre constructs
 

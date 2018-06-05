@@ -33,8 +33,12 @@ shows an overview of a CoCoSim model “unsafe\_1\_PP".
 
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety000.png "CoCoSim Model")
 
-Figure <a href="#jsoninport" data-reference-type="ref" data-reference="jsoninport">[jsoninport]</a>
-shows a snippet of its JSON representation. <span
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/In1.png" data-reference-type="ref" data-reference="jsoninport">[JSON Representation]</a>
+shows a snippet of its JSON representation. 
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/In1.png "JSON Representation of CoCoSim Model")
+
+<span
 class="sans-serif">“In1"</span> and <span
 class="sans-serif">“In2"</span> are the names of the inport blocks;
 <span class="sans-serif">“Inport"</span> is the type of block <span

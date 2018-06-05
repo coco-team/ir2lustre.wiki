@@ -90,7 +90,12 @@ class="sans-serif">“Safety"</span>.
 
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety0.png "CoCoSim Model of Safety Property")
 
-Figure <a href="#jsonsafetybody" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody]</a>
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety1.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody1]</a>
+<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety2.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody2]</a>
+<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety3.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody3]</a>
+<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety4.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody4]</a>
+<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety5.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody5]</a>
+<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety6.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody6]</a>
 shows the definition of the observer block body in JSON, including three
 inports <span class="sans-serif">“In1", “In2"</span>, and <span
 class="sans-serif">“Out1"</span>, an outport <span

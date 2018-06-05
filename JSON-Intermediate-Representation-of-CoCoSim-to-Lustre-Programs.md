@@ -375,9 +375,13 @@ including state transition diagrams, flow charts, state transition
 tables, and truth tables, allows to model how your system reacts to
 events, conditions, and external inputs. Stateflow can also be used to
 model state machines and its behaviors.
-Figure <a href="#sf" data-reference-type="ref" data-reference="sf">[sf]</a>
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf.png" data-reference-type="ref" data-reference="sf">[Stateflow]</a>
 shows a stateflow example, which has 4 states start, decreasing,
-increasing, and stable and a junction. Each state transits to the same
+increasing, and stable and a junction. 
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf.png "A Stateflow Example")
+
+Each state transits to the same
 junction without any condition. The junction transits to decrease,
 stable, or increase state depending on the condition, whether <span
 class="sans-serif">population</span> is greater than, equal to or less
@@ -434,9 +438,14 @@ A junction is a decision point for transitions. Junctions are compressed
 to simple transitions to states based on its semantics. A simple
 transition is defined as a transition from a state to another state
 based on some condition.
-Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>
+Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[Conversion of Stateflow Charts]</a>
 shows a conversion from a stateflow chart with junctions to an
-equivalent one without junctions. Compression of junctions follows the
+equivalent one without junctions. 
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf1.png "Original CoCoSim Model")
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf2.png "Original CoCoSim Model")
+
+Compression of junctions follows the
 evaluation rule of junctions in stateflow charts. Consider the example
 in
 Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>,

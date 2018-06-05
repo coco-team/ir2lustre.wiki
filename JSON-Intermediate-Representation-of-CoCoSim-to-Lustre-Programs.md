@@ -28,10 +28,9 @@ in the CoCoSim model. The value of <span
 class="sans-serif">“Port"</span> of inports or outports is the position
 index in the inputs or outputs.
 
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety000.png" data-reference-type="ref" data-reference="cocosimmodel">[cocosimmodel]</a>
-shows an overview of a CoCoSim model “unsafe\_1\_PP".
+Figure [1](#figure1) shows an overview of a CoCoSim model “unsafe\_1\_PP".
 
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety000.png "CoCoSim Model")
+<a id="figure1">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety000.png "CoCoSim Model")</a>
 
 Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/In1.png" data-reference-type="ref" data-reference="jsoninport">[JSON Representation]</a>
 shows a snippet of its JSON representation. 

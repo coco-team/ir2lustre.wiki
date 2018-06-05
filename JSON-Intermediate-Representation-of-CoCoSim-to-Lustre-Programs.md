@@ -174,8 +174,8 @@ equation, where the outport is the output of the equation and the right
 hand side of the equation is the definition of the output. The right
 hand side expression is translated recursively.
 Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus0.png" data-reference-type="ref" data-reference="lus">[LustreProgram0]</a>
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus1.png" data-reference-type="ref" data-reference="lus1">[LustreProgram1]</a>
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus2.png" data-reference-type="ref" data-reference="lus2">[LustreProgram2]</a>
+<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus1.png" data-reference-type="ref" data-reference="lus1">[LustreProgram1]</a>
+<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus2.png" data-reference-type="ref" data-reference="lus2">[LustreProgram2]</a>
 shows the Lustre programs translated from the CoCoSim model
 “unsafe\_1\_PP". Each expression is defined in terms of the following
 operators. We will describe the mappings of those operators in Lustre in
@@ -281,7 +281,9 @@ then ⋯ else if ⋯ then ⋯</span> . For the IF operator, the conditional
 expressions are translated separately using the expression parser
 *ParBoiled* as the conditional expressions are in the string format. The
 expressions are defined by the syntax in
-Figure <a href="#fig:grammar" data-reference-type="ref" data-reference="fig:grammar">[fig:grammar]</a>.
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/grammar.png" data-reference-type="ref" data-reference="fig:grammar">[fig:grammar]</a>.
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety000.png "Condition Grammar")
 
 When parsing the expressions, the expression will be constructed as an
 abstract syntax tree. As we traverse the abstract syntax tree, the

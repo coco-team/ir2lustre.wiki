@@ -331,24 +331,38 @@ contract by identifying with the signature of the calling node. The
 translation of expressions of contracts is the same as translating
 expressions in the subsystem blocks.
 
-Figure <a href="#contractmodel" data-reference-type="ref" data-reference="contractmodel">[contractmodel]</a>
-shows a CoCoSim model “bacterialPopulation" using contracts. And the
-contract body definition is shown in
-Figure <a href="#contractdef" data-reference-type="ref" data-reference="contractdef">[contractdef]</a>,
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract.png" data-reference-type="ref" data-reference="contractmodel">[contractmodel]</a>
+shows a CoCoSim model “bacterialPopulation" using contracts. 
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract.png "CoCoSim Contract Model")
+
+The contract body definition is shown in
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract1.png" data-reference-type="ref" data-reference="contractdef">[contractdef]</a>,
 where it has one <span class="sans-serif">assume</span>, two <span
 class="sans-serif">guarantees</span>, and three <span
 class="sans-serif">mode</span> connecting to the <span
 class="sans-serif">validator</span> block. The <span
 class="sans-serif">validator</span> block always has an outport <span
 class="sans-serif">valid</span>.
-Figure <a href="#jsoncontract" data-reference-type="ref" data-reference="jsoncontract">[jsoncontract]</a>
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract1.png "CoCoSim Contract Model")
+
+
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontract.png" data-reference-type="ref" data-reference="jsoncontract">[jsoncontract]</a>
 and
-Figure <a href="#jsoncontractdef" data-reference-type="ref" data-reference="jsoncontractdef">[jsoncontractdef]</a>
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontractdef.png" data-reference-type="ref" data-reference="jsoncontractdef">[jsoncontractdef]</a>
 are the overview of CoCoSim model <span
 class="sans-serif">“bacterialPopulation"</span> and its contract
-definition in JSON respectively. The Lustre programs translated from the
+definition in JSON respectively. 
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontract.png "CoCoSim Contract Model")
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontractdef.png "CoCoSim Contract Model")
+
+The Lustre programs translated from the
 JSON model of the bacterialPopulation are shown
-Figure <a href="#lusnodecon" data-reference-type="ref" data-reference="lusnodecon">[lusnodecon]</a> <a href="#luscon" data-reference-type="ref" data-reference="luscon">[luscon]</a>.
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png" data-reference-type="ref" data-reference="lusnodecon">[lusnodecon]</a> <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/luscon.png" data-reference-type="ref" data-reference="luscon">[luscon]</a>.
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png "Contract in Lustre")
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/luscon.png "Contract in Lustre")
 
 ## 2.4 Translation of Stateflow Charts
 

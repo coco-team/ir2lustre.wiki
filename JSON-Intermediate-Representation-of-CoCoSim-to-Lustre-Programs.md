@@ -283,7 +283,7 @@ expressions are translated separately using the expression parser
 expressions are defined by the syntax in
 Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/grammar.png" data-reference-type="ref" data-reference="fig:grammar">[fig:grammar]</a>.
 
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety000.png "Condition Grammar")
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/grammar.png "Condition Grammar")
 
 When parsing the expressions, the expression will be constructed as an
 abstract syntax tree. As we traverse the abstract syntax tree, the

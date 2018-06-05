@@ -448,7 +448,7 @@ equivalent one without junctions.
 Compression of junctions follows the
 evaluation rule of junctions in stateflow charts. Consider the example
 in
-Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>,
+In the above Figure,
 there are 4 states and 1 junction in the original stateflow chart on the
 left, where S1 is the start state. At the beginning of the system clock
 tick, the system starts evaluating C1 and C2, if C1 and C2 are both
@@ -464,9 +464,11 @@ S3. If C2 and C3 are both invalid and C1 is valid, the system execute
 Ac1 and set the next active state id to the id of S1. If C1 is invalid
 and C4 is valid, the system execute S1’s exit actions, Ac4, At4, and
 entD(). Otherwise, it will stay in S1 and execute S1’s During actions.
-Figure <a href="#automaton" data-reference-type="ref" data-reference="automaton">[automaton]</a>
-shows the Lustre automaton for the stateflow in
-Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[sf1]</a>.
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/automaton.png" data-reference-type="ref" data-reference="automaton">[automaton]</a>
+shows the Lustre automaton for the stateflow in above
+Figure.
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/automaton.png "Lustre Automaton")
 
 ## 2.5 Mapping Information
 

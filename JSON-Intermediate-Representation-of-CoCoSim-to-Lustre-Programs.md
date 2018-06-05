@@ -84,7 +84,7 @@ Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/
 shows the CoCoSim model of the observer block <span
 class="sans-serif">“Safety"</span>.
 
-![alt text](hhttps://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety0.png "CoCoSim Model of "Safety" Property")
+![alt text](hhttps://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety0.png "CoCoSim Model of Safety Property")
 
 
 Figure <a href="#jsonsafetybody" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody]</a>

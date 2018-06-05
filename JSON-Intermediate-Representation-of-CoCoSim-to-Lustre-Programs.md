@@ -139,6 +139,8 @@ shows a mapping from basic CoCoSim blocks to their equivalent
 representations in Lustre, which is currently supported by the
 translator.
 
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/basicmapping.png "Basic Blocks Mapping")
+
 ## 2.1 CoCoSim constructs to Lustre constructs
 
 #### Subsystem, Inport, and Outport

@@ -65,10 +65,14 @@ class="sans-serif">“Out1"</span>. Safety is an observer block that
 defines a property in terms of inputs and outputs of the subsystem block
 “unsafe\_1\_PP". Safety\_term is a terminator block.
 
-Figure <a href="#jsonsafety" data-reference-type="ref" data-reference="jsonsafety">[jsonsafety]</a>
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety.png" data-reference-type="ref" data-reference="jsonsafety">[jsonsafety]</a>
 shows a snippet of the observer block “safety" in JSON, which is a type
 of subsystem block with the annotation type <span
-class="sans-serif">“ensures"</span>. It connects with <span
+class="sans-serif">“ensures"</span>. 
+
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety.png "Safety Block in JSON")
+
+It connects with <span
 class="sans-serif">“SrcBlock"</span> with handles <span
 class="sans-serif">{77.0003662109375, 78.0003662109375,
 920008544921875}</span>, which are the handles of inports <span

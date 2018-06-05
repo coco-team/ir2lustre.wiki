@@ -361,7 +361,10 @@ definition in JSON respectively.
 The Lustre programs translated from the
 JSON model of the bacterialPopulation are shown
 Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png" data-reference-type="ref" data-reference="lusnodecon">[lusnodecon]</a> <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/luscon.png" data-reference-type="ref" data-reference="luscon">[luscon]</a>.
+
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png "Contract in Lustre")
+
+
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/luscon.png "Contract in Lustre")
 
 ## 2.4 Translation of Stateflow Charts

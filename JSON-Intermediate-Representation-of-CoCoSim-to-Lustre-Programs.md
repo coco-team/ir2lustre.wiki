@@ -111,13 +111,14 @@ class="sans-serif">States</span>, <span
 class="sans-serif">Junctions</span>, and <span
 class="sans-serif">Truthtables</span>, where each of them is an array of
 items as shown in the example in
-Figure <a href="#stateflow_json" data-reference-type="ref" data-reference="stateflow_json">[stateflow_json]</a>.
-<span class="sans-serif">Data</span> defines input, output, and local
-variables used in the Stateflow. <span class="sans-serif">States</span>
+Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/stateflow_json.png" data-reference-type="ref" data-reference="stateflow_json">[stateflow_json]</a>,
+where <span class="sans-serif">Data</span> defines input, output, and local
+variables used in the Stateflow, <span class="sans-serif">States</span>
 defines state information and its composition such as state path,
 substates inside and transitions out of it, whereas <span
 class="sans-serif">Junctions</span> defines transitions associated with
 condition, condition actions and transition actions.
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/stateflow_json.png "Stateflow in JSON")
 
 # 2. Mapping from Basic CoCoSim Blocks to Lustre Constructs
 

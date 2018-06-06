@@ -35,6 +35,7 @@ Figure [1](#figure1) shows an overview of a CoCoSim model “Safety".
 <p align="center"><b>Figure 1: An overview of a CoCoSim model “Safety" </b></p>
 
 Figure [2](#figure2) shows a snippet of its JSON representation. 
+
 <a id="figure2">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/In1.png "JSON Representation of CoCoSim Model")</a>
 <p align="center"><b>Figure 2: A snippet of the JSON representation of “Safety" </b></p>
 
@@ -140,10 +141,7 @@ substates inside and transitions out of it, whereas <span
 class="sans-serif">Junctions</span> defines transitions associated with
 condition, condition actions and transition actions.
 
-
-<a id="figure6">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/stateflow_json.png "Stateflow in JSON")
-</a>
+<a id="figure6">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/stateflow_json.png)</a>
 <p align="center"><b>Figure 6: Stateflow in JSON </b></p>
 
 
@@ -154,11 +152,9 @@ shows a mapping from basic CoCoSim blocks to their equivalent
 representations in Lustre, which is currently supported by the
 translator.
 
-<a id="figure7">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/basicmapping.png "Basic Blocks Mapping")
+<a id="figure7">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/basicmapping.png "Basic Blocks Mapping")
 </a>
-<p align="center"><b>Figure 7: Mapping from Basic CoCoSim Blocks to Lustre Constructs </b></p>
-
+<p align="center"><b>Figure 7: Mapping from Basic CoCoSim Blocks to Lustre Constructs</b></p>
 
 ## 2.1 CoCoSim constructs to Lustre constructs
 
@@ -198,8 +194,7 @@ shows the Lustre programs translated from the CoCoSim model
 operators. We will describe the mappings of those operators in Lustre in
 the following paragraphs.
 
-<a id="figure7">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus0.png "Lustre Program")
+<a id="figure8">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus0.png "Lustre Program")
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus1.png "Lustre Program")
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus2.png "Lustre Program")
 </a>
@@ -312,8 +307,7 @@ Figure [9](#figure9).
 
 
 
-<a id="figure9">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/grammar.png "Condition Grammar")
+<a id="figure9">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/grammar.png "Condition Grammar")
 </a>
 <p align="center"><b>Figure 9: Condition expression grammar</b></p>
 
@@ -366,8 +360,7 @@ expressions in the subsystem blocks.
 Figure [10](#figure10)
 shows a CoCoSim model “bacterialPopulation" using contracts. 
 
-<a id="figure10">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract.png "CoCoSim Contract Model")
+<a id="figure10">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract.png "CoCoSim Contract Model")
 </a>
 <p align="center"><b>Figure 10: A CoCoSim model with contract "bacterialPopulation"</b></p>
 
@@ -381,8 +374,7 @@ class="sans-serif">validator</span> block always has an outport <span
 class="sans-serif">valid</span>.
 
 
-<a id="figure11">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract1.png "CoCoSim Contract Model")
+<a id="figure11">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract1.png "CoCoSim Contract Model")
 </a>
 <p align="center"><b>Figure 11: The contract definition</b></p>
 
@@ -393,14 +385,12 @@ are the overview of CoCoSim model <span
 class="sans-serif">“bacterialPopulation"</span> and its contract
 definitions in JSON respectively. 
 
-<a id="figure12">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontract.png "CoCoSim Contract Model")
+<a id="figure12">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontract.png "CoCoSim Contract Model")
 </a>
 <p align="center"><b>Figure 12: An overview of "bacterialPopulation" in JSON</b></p>
 
 
-<a id="figure13">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontractdef.png "CoCoSim Contract Model")
+<a id="figure13">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontractdef.png "CoCoSim Contract Model")
 </a>
 <p align="center"><b>Figure 13: An overview of "bacterialPopulation" contract definition in JSON</b></p>
 
@@ -410,8 +400,7 @@ JSON model of the bacterialPopulation are shown
 Figure [14](#figure14).
 
 
-<a id="figure14">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png "Contract in Lustre")
+<a id="figure14">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png "Contract in Lustre")
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/luscon.png "Contract in Lustre")
 </a>
 <p align="center"><b>Figure 14: The Lustre programs translated for "bacterialPopulation"</b></p>
@@ -429,8 +418,7 @@ Figure [15](#figure15)
 shows a stateflow example, which has 4 states start, decreasing,
 increasing, and stable and a junction. 
 
-<a id="figure15">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf.png "A Stateflow Example")
+<a id="figure15">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf.png "A Stateflow Example")
 </a>
 <p align="center"><b>Figure 15: A Stateflow example in JSON "bacterialPopulation"</b></p>
 
@@ -497,8 +485,7 @@ shows a conversion from a stateflow chart with junctions to an
 equivalent one without junctions. 
 
 
-<a id="figure16">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf1.png "Original CoCoSim Model")
+<a id="figure16">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf1.png "Original CoCoSim Model")
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf2.png "Original CoCoSim Model")
 </a>
 <p align="center"><b>Figure 16: A conversion from a Stateflow with junctions to an equivalent one without junctions</b></p>
@@ -526,8 +513,7 @@ Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/
 is the Lustre automaton for the stateflow in
 Figure [16](#figure16).
 
-<a id="figure17">
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/automaton.png)
+<a id="figure17">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/automaton.png)
 </a>
 <p align="center"><b>Figure 17: The Lustre program for the Stateflow in Figure [16](#figure16)</b></p>
 

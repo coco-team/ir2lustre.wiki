@@ -10,7 +10,7 @@ The front end of CoCoSim translates a CoCoSim model to an intermediate represent
 The root of the JSON file consists of meta information about the model including the file path, the sample time of the CoCoSim model and the date of the model generated, and the definition of top-level block.
 The top-level block definition is defined as a pair of block identifier and a value, where value stores its content information.
 
-We define a [JSON schema](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/cocosim_schema.json) for the intermediate representation of a CoCoSim model consisting of meta information, block content definition, and Stateflow content definition.
+We define a [JSON schema](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/cocosim_schema.json) only for the relevant data for the translation of the intermediate representation of a CoCoSim model.
 
 We will discuss block content and Stateflow content definitions in the following two sections.
 
@@ -34,10 +34,9 @@ Figure [1](#figure1) shows an overview of a CoCoSim model “Safety".
 
 <p align="center"><b>Figure 1: An overview of a CoCoSim model “Safety" </b></p>
 
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/In1.png" data-reference-type="ref" data-reference="jsoninport">[JSON Representation]</a>
-shows a snippet of its JSON representation. 
-
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/In1.png "JSON Representation of CoCoSim Model")
+Figure [2](#figure2) shows a snippet of its JSON representation. 
+<a id="figure2">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/In1.png "JSON Representation of CoCoSim Model")</a>
+<p align="center"><b>Figure 2: A snippet of the JSON representation of “Safety" </b></p>
 
 <span
 class="sans-serif">“In1"</span> and <span
@@ -66,12 +65,13 @@ class="sans-serif">“Out1"</span>. Safety is an observer block that
 defines a property in terms of inputs and outputs of the subsystem block
 “unsafe\_1\_PP". Safety\_term is a terminator block.
 
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety.png" data-reference-type="ref" data-reference="jsonsafety">[jsonsafety]</a>
+Figure [3](#figure3)
 shows a snippet of the observer block “safety" in JSON, which is a type
 of subsystem block with the annotation type <span
 class="sans-serif">“ensures"</span>. 
 
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety.png "Safety Block in JSON")
+<a id="figure3">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety.png "Safety Block in JSON")</a>
+<p align="center"><b>Figure 3: A snippet of the observer block “safety" in JSON </b></p>
 
 It connects with <span
 class="sans-serif">“SrcBlock"</span> with handles <span
@@ -85,18 +85,14 @@ class="sans-serif">“DstBlock"</span> with handle <span
 class="sans-serif">“91.000732421875"</span>, which is the handle of the
 terminator block <span class="sans-serif">“Safety\_term"</span>.
 
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety0.png" data-reference-type="ref" data-reference="cocosimsafety">[cocosimsafety]</a>
+Figure [4](#figure4)
 shows the CoCoSim model of the observer block <span
 class="sans-serif">“Safety"</span>.
 
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety0.png "CoCoSim Model of Safety Property")
+<a id="figure4">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety0.png "CoCoSim Model of Safety Property")</a>
+<p align="center"><b>Figure 4: The CoCoSim model of the observer block </b></p>
 
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety1.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody1]</a>
-<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety2.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody2]</a>
-<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety3.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody3]</a>
-<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety4.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody4]</a>
-<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety5.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody5]</a>
-<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety6.png" data-reference-type="ref" data-reference="jsonsafetybody">[jsonsafetybody6]</a>
+Figure [5](#figure5)
 shows the definition of the observer block body in JSON, including three
 inports <span class="sans-serif">“In1", “In2"</span>, and <span
 class="sans-serif">“Out1"</span>, an outport <span
@@ -115,6 +111,15 @@ class="sans-serif">“In2"</span>. They all together comprise the
 expression: <span class="sans-serif">Safety = Out1 AND (In1  &gt; =
 In2)</span>.
 
+<a id="figure5">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety1.png)
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety2.png)
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety3.png)
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety4.png)
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety5.png)
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety6.png)
+</a>
+<p align="center"><b>Figure 5: The observer block </b></p>
+
 ### A List of supported Simulink blocks: 
 _Subsystem, Vector Concatenate, Selector, Constant, Data Type Conversion, Demux, Logic, Math, MinMax, Mux, Product, Relational Operator, Rounding, Sum, Switch_ and _UnitDelay_
 
@@ -127,23 +132,33 @@ class="sans-serif">States</span>, <span
 class="sans-serif">Junctions</span>, and <span
 class="sans-serif">Truthtables</span>, where each of them is an array of
 items as shown in the example in
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/stateflow_json.png" data-reference-type="ref" data-reference="stateflow_json">[stateflow_json]</a>,
+Figure [6](#figure6),
 where <span class="sans-serif">Data</span> defines input, output, and local
 variables used in the Stateflow, <span class="sans-serif">States</span>
 defines state information and its composition such as state path,
 substates inside and transitions out of it, whereas <span
 class="sans-serif">Junctions</span> defines transitions associated with
 condition, condition actions and transition actions.
+
+
+<a id="figure6">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/stateflow_json.png "Stateflow in JSON")
+</a>
+<p align="center"><b>Figure 6: Stateflow in JSON </b></p>
+
 
 # 2. Mapping from Basic CoCoSim Blocks to Lustre Constructs
 
-Figure <a href="#basicmapping" data-reference-type="ref" data-reference="basicmapping">[basicmapping]</a>
+Figure [7](#figure7)
 shows a mapping from basic CoCoSim blocks to their equivalent
 representations in Lustre, which is currently supported by the
 translator.
 
+<a id="figure7">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/basicmapping.png "Basic Blocks Mapping")
+</a>
+<p align="center"><b>Figure 7: Mapping from Basic CoCoSim Blocks to Lustre Constructs </b></p>
+
 
 ## 2.1 CoCoSim constructs to Lustre constructs
 
@@ -177,13 +192,21 @@ Each outport and its connected expressions are translated into an
 equation, where the outport is the output of the equation and the right
 hand side of the equation is the definition of the output. The right
 hand side expression is translated recursively.
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus0.png" data-reference-type="ref" data-reference="lus">[LustreProgram0]</a>
-<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus1.png" data-reference-type="ref" data-reference="lus1">[LustreProgram1]</a>
-<a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus2.png" data-reference-type="ref" data-reference="lus2">[LustreProgram2]</a>
+Figure [8](#figure8)
 shows the Lustre programs translated from the CoCoSim model
-“unsafe\_1\_PP". Each expression is defined in terms of the following
+“Safety". Each expression is defined in terms of the following
 operators. We will describe the mappings of those operators in Lustre in
 the following paragraphs.
+
+<a id="figure7">
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus0.png "Lustre Program")
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus1.png "Lustre Program")
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lus2.png "Lustre Program")
+</a>
+<p align="center"><b>Figure 8: The translated Lustre Program for "Safety"</b></p>
+
+
+
 
 #### Subsystem
 
@@ -285,9 +308,14 @@ then ⋯ else if ⋯ then ⋯</span> . For the IF operator, the conditional
 expressions are translated separately using the expression parser
 *ParBoiled* as the conditional expressions are in the string format. The
 expressions are defined by the syntax in
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/grammar.png" data-reference-type="ref" data-reference="fig:grammar">[fig:grammar]</a>.
+Figure [9](#figure9).
 
+
+
+<a id="figure9">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/grammar.png "Condition Grammar")
+</a>
+<p align="center"><b>Figure 9: Condition expression grammar</b></p>
 
 When parsing the expressions, the expression will be constructed as an
 abstract syntax tree. As we traverse the abstract syntax tree, the
@@ -335,13 +363,16 @@ contract by identifying with the signature of the calling node. The
 translation of expressions of contracts is the same as translating
 expressions in the subsystem blocks.
 
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract.png" data-reference-type="ref" data-reference="contractmodel">[contractmodel]</a>
+Figure [10](#figure10)
 shows a CoCoSim model “bacterialPopulation" using contracts. 
 
+<a id="figure10">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract.png "CoCoSim Contract Model")
+</a>
+<p align="center"><b>Figure 10: A CoCoSim model with contract "bacterialPopulation"</b></p>
 
 The contract body definition is shown in
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract1.png" data-reference-type="ref" data-reference="contractdef">[contractdef]</a>,
+Figure [11](#figure11),
 where it has one <span class="sans-serif">assume</span>, two <span
 class="sans-serif">guarantees</span>, and three <span
 class="sans-serif">mode</span> connecting to the <span
@@ -349,27 +380,42 @@ class="sans-serif">validator</span> block. The <span
 class="sans-serif">validator</span> block always has an outport <span
 class="sans-serif">valid</span>.
 
+
+<a id="figure11">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/contract1.png "CoCoSim Contract Model")
+</a>
+<p align="center"><b>Figure 11: The contract definition</b></p>
 
-
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontract.png" data-reference-type="ref" data-reference="jsoncontract">[jsoncontract]</a>
+Figure [12](#figure12)
 and
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontractdef.png" data-reference-type="ref" data-reference="jsoncontractdef">[jsoncontractdef]</a>
+Figure [13](#figure13)
 are the overview of CoCoSim model <span
 class="sans-serif">“bacterialPopulation"</span> and its contract
-definition in JSON respectively. 
+definitions in JSON respectively. 
 
+<a id="figure12">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontract.png "CoCoSim Contract Model")
+</a>
+<p align="center"><b>Figure 12: An overview of "bacterialPopulation" in JSON</b></p>
+
+
+<a id="figure13">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/jsoncontractdef.png "CoCoSim Contract Model")
+</a>
+<p align="center"><b>Figure 13: An overview of "bacterialPopulation" contract definition in JSON</b></p>
+
 
 The Lustre programs translated from the
 JSON model of the bacterialPopulation are shown
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png" data-reference-type="ref" data-reference="lusnodecon">[lusnodecon]</a> <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/luscon.png" data-reference-type="ref" data-reference="luscon">[luscon]</a>.
+Figure [14](#figure14).
 
+
+<a id="figure14">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/lusnodecon.png "Contract in Lustre")
-
-
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/luscon.png "Contract in Lustre")
+</a>
+<p align="center"><b>Figure 14: The Lustre programs translated for "bacterialPopulation"</b></p>
+
 
 ## 2.4 Translation of Stateflow Charts
 
@@ -379,11 +425,15 @@ including state transition diagrams, flow charts, state transition
 tables, and truth tables, allows to model how your system reacts to
 events, conditions, and external inputs. Stateflow can also be used to
 model state machines and its behaviors.
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf.png" data-reference-type="ref" data-reference="sf">[Stateflow]</a>
+Figure [15](#figure15)
 shows a stateflow example, which has 4 states start, decreasing,
 increasing, and stable and a junction. 
 
+<a id="figure15">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf.png "A Stateflow Example")
+</a>
+<p align="center"><b>Figure 15: A Stateflow example in JSON "bacterialPopulation"</b></p>
+
 
 Each state transits to the same
 junction without any condition. The junction transits to decrease,
@@ -394,7 +444,7 @@ semantics.
 
 ### 2.4.1 Translation of States
 
-Staeflow has two types of states: exclusive and parallel. State can be
+Stateflow has two types of states: exclusive and parallel. State can be
 nested in another state. Each state has nine different actions i.e.,
 Entry, During, Exit, Bind, On, OnAfter, OnBefore, OnAt, and OnEvery.
 Among those, the translation currently only supports Entry, During and
@@ -442,12 +492,16 @@ A junction is a decision point for transitions. Junctions are compressed
 to simple transitions to states based on its semantics. A simple
 transition is defined as a transition from a state to another state
 based on some condition.
-Figure <a href="#sf1" data-reference-type="ref" data-reference="sf1">[Conversion of Stateflow Charts]</a>
+Figure [16](#figure16)
 shows a conversion from a stateflow chart with junctions to an
 equivalent one without junctions. 
 
+
+<a id="figure16">
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf1.png "Original CoCoSim Model")
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/sf2.png "Original CoCoSim Model")
+</a>
+<p align="center"><b>Figure 16: A conversion from a Stateflow with junctions to an equivalent one without junctions</b></p>
 
 Compression of junctions follows the
 evaluation rule of junctions in stateflow charts. Consider the example
@@ -469,10 +523,13 @@ Ac1 and set the next active state id to the id of S1. If C1 is invalid
 and C4 is valid, the system execute S1’s exit actions, Ac4, At4, and
 entD(). Otherwise, it will stay in S1 and execute S1’s During actions.
 Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/automaton.png" data-reference-type="ref" data-reference="automaton">[automaton]</a>
-shows the Lustre automaton for the stateflow in above
-Figure.
+is the Lustre automaton for the stateflow in
+Figure [16](#figure16).
 
-![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/automaton.png "Lustre Automaton")
+<a id="figure17">
+![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/automaton.png)
+</a>
+<p align="center"><b>Figure 17: The Lustre program for the Stateflow in Figure [16](#figure16)</b></p>
 
 ## 2.5 Mapping Information
 

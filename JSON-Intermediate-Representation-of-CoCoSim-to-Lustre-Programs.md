@@ -115,6 +115,9 @@ class="sans-serif">“In2"</span>. They all together comprise the
 expression: <span class="sans-serif">Safety = Out1 AND (In1  &gt; =
 In2)</span>.
 
+### A List of supported Simulink blocks: 
+_Subsystem, Vector Concatenate, Selector, Constant, Data Type Conversion, Demux, Logic, Math, MinMax, Mux, Product, Relational Operator, Rounding, Sum, Switch_ and _UnitDelay_
+
 ## 1.2 CoCoSim Stateflow in JSON
 
 A Stateflow is defined as the value of <span

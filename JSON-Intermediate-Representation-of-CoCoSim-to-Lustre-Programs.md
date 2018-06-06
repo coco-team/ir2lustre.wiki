@@ -513,7 +513,7 @@ Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/
 is the Lustre automaton for the stateflow in
 Figure [16](#figure16).
 
-<a id="figure17">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/automaton.png)
+<a id="figure17">![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/automaton.png)
 </a>
 <p align="center"><b>Figure 17: The Lustre program for the Stateflow in Figure [16](#figure16)</b></p>
 

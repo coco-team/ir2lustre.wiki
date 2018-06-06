@@ -118,7 +118,7 @@ In2)</span>.
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety5.png)
 ![alt text](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/safety6.png)
 </a>
-<p align="center"><b>Figure 5: The observer block </b></p>
+<p align="center"><b>Figure 5: The observer block in JSON</b></p>
 
 ### A List of supported Simulink blocks: 
 _Subsystem, Vector Concatenate, Selector, Constant, Data Type Conversion, Demux, Logic, Math, MinMax, Mux, Product, Relational Operator, Rounding, Sum, Switch_ and _UnitDelay_

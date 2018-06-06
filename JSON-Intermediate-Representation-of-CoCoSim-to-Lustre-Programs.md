@@ -509,7 +509,7 @@ S3. If C2 and C3 are both invalid and C1 is valid, the system execute
 Ac1 and set the next active state id to the id of S1. If C1 is invalid
 and C4 is valid, the system execute S1’s exit actions, Ac4, At4, and
 entD(). Otherwise, it will stay in S1 and execute S1’s During actions.
-Figure <a href="https://github.com/coco-team/ir2lustre/blob/master/docs/figures/automaton.png" data-reference-type="ref" data-reference="automaton">[automaton]</a>
+Figure [17](#figure17)
 is the Lustre automaton for the stateflow in
 Figure [16](#figure16).
 

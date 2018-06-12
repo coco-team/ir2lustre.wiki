@@ -12,7 +12,7 @@ The top-level block definition is defined as a pair of block identifier and a va
 
 We define a [JSON schema](https://github.com/coco-team/ir2lustre/blob/master/docs/figures/cocosim_schema.json) only for the relevant data for the translation.
 
-We will discuss block content and Stateflow content definitions in the following two sections.
+We will discuss block content and Stateflow content definitions in JSON in the following two subsections.
 
 ## 1.1 CoCoSim Blocks in JSON
 

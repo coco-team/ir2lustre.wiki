@@ -2,9 +2,7 @@
 CoCoSim supports a subset of the blocks provided by the Simulink toolset. 
 A CoCoSim model is a visualization of a set of Simulink blocks declarations, their connectivities and Stateflows.
 The translation supports a subset of CoCoSim functional blocks including _Vector Concatenate, Selector, Constant, Data Type Conversion, Demux, Logic, Math, MinMax, Mux, Product, Relational Operator, Rounding, Sum, Switch_ and _UnitDelay_. 
-In addition to the list of functional blocks, we extends Simulink with contract blocks to allow modeling _assume, guarantee, mode, requires_ and _ensures_, which are essentially Subsystem blocks in Simulink. 
-One of the goals of CoCoSim is to verify properties about the model. 
-A property is encoded in _Observer_ block, which is a subsystem block in Simulink. 
+One of the goals of CoCoSim is to verify specifications about the behavior of the model. In addition to the list of functional blocks, we extend Simulink with contract blocks to allow modeling _assume, guarantee, mode, requires_ and _ensures_, which are essentially Subsystem blocks in Simulink. A property can also be specified by an _Observer_ block, which is a subsystem block in Simulink.
 
 The front end of CoCoSim translates a CoCoSim model to an intermediate representation in JSON. 
 The root of the JSON file consists of meta information about the model including the file path, the sample time of the CoCoSim model and the date of the model generated, and the definition of top-level block.
